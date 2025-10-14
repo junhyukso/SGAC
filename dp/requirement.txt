@@ -1,0 +1,4 @@
+seaborn==0.13.2
+mujoco==2.3.5
+gdown==5.2.0
+huggingface_hub==0.25.2

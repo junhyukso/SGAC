@@ -65,11 +65,11 @@ You can run our simulation enviornment evauluation by `bash script/[task_name]/e
 
 | Vanilla Open-Loop | Vanilla Closed-Loop | Ours |
 |:---:|:---:|:---:|
-| <img src="data/ol_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/cl_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/ouror.gif" width="180" autoplay loop muted playsinline></img> |
+| <img src="data/ol_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/cl_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/pusht_ours.gif" width="180" autoplay loop muted playsinline></img> |
 
 | Vanilla Open-Loop | Vanilla Closed-Loop | Ours |
 |:---:|:---:|:---:|
-| <img src="data/olol.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/clcl.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/ourour.pdf" width="180" autoplay loop muted playsinline></img> |
+| <img src="data/olol.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/clcl.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/ourour.gif" width="180" autoplay loop muted playsinline></img> |
 
 
 ## Acknowledgements

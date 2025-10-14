@@ -65,11 +65,11 @@ You can run our simulation enviornment evauluation by `bash script/[task_name]/e
 
 | Vanilla Open-Loop | Vanilla Closed-Loop | Ours |
 |:---:|:---:|:---:|
-| <img src="dp/data/ol_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> | <img src="dp/data/cl_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> | <img src="dp/data/ours_perturb=1.0_w=2.23_tau=0.9_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> |
+| <img src="data/ol_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/cl_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/ours_perturb=1.0_w=2.23_tau=0.9_seed=20021_ep=21.gif" width="180" autoplay loop muted playsinline></img> |
 
 | Vanilla Open-Loop | Vanilla Closed-Loop | Ours |
 |:---:|:---:|:---:|
-| <img src="data/[ours_p=0.0003_ah=15_w=0.0_tau=0.0]rollout_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_ep8_failure.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/[ours_p=0.0003_ah=1_w=0.0_tau=0.0]rollout_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_ep8_failure.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/[ours_p=0.0003_ah=1_w=0.1_tau=1.0]rollout_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_ep8_success.gif" width="180" autoplay loop muted playsinline></img> |
+| <img src="data/olol.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/clcl.gif" width="180" autoplay loop muted playsinline></img> | <img src="data/ourour.pdf" width="180" autoplay loop muted playsinline></img> |
 
 
 ## Acknowledgements
